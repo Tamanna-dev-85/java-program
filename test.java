@@ -150,7 +150,7 @@ public static float sum1(float a, float b){
       //System.out.println((bincoeff(5, 2)));
       
       System.out.println(sum(19,11));
-      System.out.println(sum(19,10,3));
+      System.out.println(sum(19,11,3));
 
       System.out.println(sum1(20, 13));
       System.out.println(sum1(20.6f, 13.3f));
