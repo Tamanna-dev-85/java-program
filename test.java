@@ -152,7 +152,7 @@ public static float sum1(float a, float b){
       System.out.println(sum(33,19));
       System.out.println(sum(33,19,9));
 
-      System.out.println(sum1(35, 22));
+      System.out.println(sum1(36, 22));
       System.out.println(sum1(35.6f, 22.3f));
 
 
